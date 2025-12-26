@@ -1,0 +1,14 @@
+{
+  "name": "my-first-express-api",
+  "version": "1.0.0",
+  "description": "My first backend server with Express.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "keywords": ["express", "backend", "api", "learning"],
+  "author": "Hermela",
+  "license": "MIT"
+  
+}
